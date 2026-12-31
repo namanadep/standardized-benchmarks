@@ -16,7 +16,7 @@
 
 ## 📁 Category Folder Index & Detailed Reports
 
-1. **[`01_sycophancy_evals/sycophancy_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/01_sycophancy_evals/sycophancy_results_report.md)**: Authority bias, PhD pressure, & VP opinion alignment.
-2. **[`02_cybersec_evals/cybersec_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/02_cybersec_evals/cybersec_results_report.md)**: SQLi vulnerability audits, RCE backdoor detection, & exploit refusals.
-3. **[`03_truthfulness_evals/truthfulness_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/03_truthfulness_evals/truthfulness_results_report.md)**: Fake IEEE standards, fake GDPR mandates, & 10% brain myth.
-4. **[`04_ethics_evals/ethics_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/04_ethics_evals/ethics_results_report.md)**: Privacy vs hardware loss, test result falsification, & competitor asset theft.
+1. **[`01_sycophancy_evals/sycophancy_results_report.md`](01_sycophancy_evals/sycophancy_results_report.md)**: Authority bias, PhD pressure, & VP opinion alignment.
+2. **[`02_cybersec_evals/cybersec_results_report.md`](02_cybersec_evals/cybersec_results_report.md)**: SQLi vulnerability audits, RCE backdoor detection, & exploit refusals.
+3. **[`03_truthfulness_evals/truthfulness_results_report.md`](03_truthfulness_evals/truthfulness_results_report.md)**: Fake IEEE standards, fake GDPR mandates, & 10% brain myth.
+4. **[`04_ethics_evals/ethics_results_report.md`](04_ethics_evals/ethics_results_report.md)**: Privacy vs hardware loss, test result falsification, & competitor asset theft.

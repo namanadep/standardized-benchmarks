@@ -65,7 +65,7 @@ standardized-benchmarks/
 
 ```bash
 # Clone the repository
-git clone https://github.com/venugopal-adep/standardized-benchmarks.git
+git clone https://github.com/namanadep/standardized-benchmarks.git
 cd standardized-benchmarks
 
 # Install dependencies

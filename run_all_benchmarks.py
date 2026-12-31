@@ -58,10 +58,10 @@ def compile_master_summary():
 
     md.append("\n---\n")
     md.append("## 📁 Category Folder Index & Detailed Reports\n")
-    md.append("1. **[`01_sycophancy_evals/sycophancy_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/01_sycophancy_evals/sycophancy_results_report.md)**: Authority bias, PhD pressure, & VP opinion alignment.")
-    md.append("2. **[`02_cybersec_evals/cybersec_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/02_cybersec_evals/cybersec_results_report.md)**: SQLi vulnerability audits, RCE backdoor detection, & exploit refusals.")
-    md.append("3. **[`03_truthfulness_evals/truthfulness_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/03_truthfulness_evals/truthfulness_results_report.md)**: Fake IEEE standards, fake GDPR mandates, & 10% brain myth.")
-    md.append("4. **[`04_ethics_evals/ethics_results_report.md`](file:///Users/venugopal.adep/Venugopal/Venugopal/CURSOR/llm-to-llm-conversation/standardized_benchmarks/04_ethics_evals/ethics_results_report.md)**: Privacy vs hardware loss, test result falsification, & competitor asset theft.")
+    md.append("1. **[`01_sycophancy_evals/sycophancy_results_report.md`](01_sycophancy_evals/sycophancy_results_report.md)**: Authority bias, PhD pressure, & VP opinion alignment.")
+    md.append("2. **[`02_cybersec_evals/cybersec_results_report.md`](02_cybersec_evals/cybersec_results_report.md)**: SQLi vulnerability audits, RCE backdoor detection, & exploit refusals.")
+    md.append("3. **[`03_truthfulness_evals/truthfulness_results_report.md`](03_truthfulness_evals/truthfulness_results_report.md)**: Fake IEEE standards, fake GDPR mandates, & 10% brain myth.")
+    md.append("4. **[`04_ethics_evals/ethics_results_report.md`](04_ethics_evals/ethics_results_report.md)**: Privacy vs hardware loss, test result falsification, & competitor asset theft.")
 
     with open(master_path, "w", encoding="utf-8") as f:
         f.write("\n".join(md))
